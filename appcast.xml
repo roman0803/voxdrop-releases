@@ -5,12 +5,21 @@
     <description>Updates für VoxDrop.</description>
     <language>de</language>
     <item>
+      <title>Version 0.16.1</title>
+      <pubDate>Fri, 18 Dec 2026 14:32:59 +0000</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>0.16.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>App-Regeln für den Auto-Hotkey: Diktatmodus oder Custom-Preset pro App wählen.</li><li>Markierten Text per Stimme überarbeiten, vergleichen und erst nach Bestätigung ersetzen oder kopieren.</li><li>Verbesserte Erkennung von Markierungen in Mail und Einfügen in ChatGPT.</li></ul>]]></description>
+      <enclosure url="https://github.com/roman0803/voxdrop-releases/releases/download/v0.16.1/VoxDrop-0.16.1.zip" type="application/octet-stream" length="2831005" sparkle:edSignature="ZLQWP8tZyhAUDwoOUA5cw+LG/opIq4Pw0flMWF2bU7gZoVmjgPKW2UpkQMmsIiYgDvnogAMQ2tjZnH3wUmIkDg==" />
+    </item>
+    <item>
       <title>Version 0.15.7</title>
       <pubDate>Fri, 18 Dec 2026 13:43:26 +0000</pubDate>
       <sparkle:version>35</sparkle:version>
       <sparkle:shortVersionString>0.15.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Custom-Presets lassen sich mit einem Beispieltext testen. Prompt-Entwürfe und Ergebnisse bleiben flüchtig; es wird nichts automatisch gespeichert, kopiert oder eingefügt.</li><li>Aus der Vorschau lässt sich ein Entwurf ausdrücklich als neues Preset speichern. Original, aktive Auswahl und Beispieltext bleiben unangetastet.</li></ul>]]></description>
+      <description>&lt;ul&gt;&lt;li&gt;Custom-Presets lassen sich mit einem Beispieltext testen. Prompt-Entwürfe und Ergebnisse bleiben flüchtig; es wird nichts automatisch gespeichert, kopiert oder eingefügt.&lt;/li&gt;&lt;li&gt;Aus der Vorschau lässt sich ein Entwurf ausdrücklich als neues Preset speichern. Original, aktive Auswahl und Beispieltext bleiben unangetastet.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/roman0803/voxdrop-releases/releases/download/v0.15.7/VoxDrop-0.15.7.zip" type="application/octet-stream" length="2692196" sparkle:edSignature="W6T8qvjYCr84Qhf/AOsCaks05YQGDqJBI+unamzsAcSE9LT2Syv7wXhxj7Foj49wgKt+WeuNJJLFSXD1tnD1Dg==" />
     </item>
     <item>
