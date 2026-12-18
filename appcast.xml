@@ -5,12 +5,21 @@
     <description>Updates für VoxDrop.</description>
     <language>de</language>
     <item>
+      <title>Version 0.15.7</title>
+      <pubDate>Fri, 18 Dec 2026 13:43:26 +0000</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>0.15.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Custom-Presets lassen sich mit einem Beispieltext testen. Prompt-Entwürfe und Ergebnisse bleiben flüchtig; es wird nichts automatisch gespeichert, kopiert oder eingefügt.</li><li>Aus der Vorschau lässt sich ein Entwurf ausdrücklich als neues Preset speichern. Original, aktive Auswahl und Beispieltext bleiben unangetastet.</li></ul>]]></description>
+      <enclosure url="https://github.com/roman0803/voxdrop-releases/releases/download/v0.15.7/VoxDrop-0.15.7.zip" type="application/octet-stream" length="2692196" sparkle:edSignature="W6T8qvjYCr84Qhf/AOsCaks05YQGDqJBI+unamzsAcSE9LT2Syv7wXhxj7Foj49wgKt+WeuNJJLFSXD1tnD1Dg==" />
+    </item>
+    <item>
       <title>Version 0.15.5</title>
       <pubDate>Fri, 18 Dec 2026 13:24:09 +0000</pubDate>
       <sparkle:version>33</sparkle:version>
       <sparkle:shortVersionString>0.15.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Hotkeys pro Modus, inklusive separater Toggle-Belegung und Unterstützung für Maustasten.</li><li>Sichereres Einfügen: Bei einem Fokuswechsel bleibt das Diktat über eine kompakte Kopierkarte verfügbar. Die Karte übernimmt die jeweilige Modusfarbe.</li><li>Schlägt die KI-Nachbearbeitung fehl, lässt sich der Rohtext kopieren.</li><li>Startcheck für Mikrofon, Bedienungshilfen, Groq-Schlüssel und Standard-Hotkey.</li></ul>]]></description>
+      <description>&lt;ul&gt;&lt;li&gt;Hotkeys pro Modus, inklusive separater Toggle-Belegung und Unterstützung für Maustasten.&lt;/li&gt;&lt;li&gt;Sichereres Einfügen: Bei einem Fokuswechsel bleibt das Diktat über eine kompakte Kopierkarte verfügbar. Die Karte übernimmt die jeweilige Modusfarbe.&lt;/li&gt;&lt;li&gt;Schlägt die KI-Nachbearbeitung fehl, lässt sich der Rohtext kopieren.&lt;/li&gt;&lt;li&gt;Startcheck für Mikrofon, Bedienungshilfen, Groq-Schlüssel und Standard-Hotkey.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/roman0803/voxdrop-releases/releases/download/v0.15.5/VoxDrop-0.15.5.zip" type="application/octet-stream" length="2562269" sparkle:edSignature="nWjXvjaQzgMo/cXKgtonr6XD5PPLilKFx+Qwq2adGq4VPCQ+lwIsjRSc+5t7LgJ0xIeQcwNcCzI0JK4il3X2Aw==" />
     </item>
     <item>
